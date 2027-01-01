@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+dist
+web/dist
+coverage
+test
+.env
+.env.*
+*.log
+*.md
+Dockerfile
+.dockerignore
